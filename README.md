@@ -1,6 +1,6 @@
 <div align="center">
 
-[![시연 영상](https://img.youtube.com/vi/(여기에 유튜브 영상 ID를 넣으세요)/hqdefault.jpg)](https://www.youtube.com/watch?v=(여기에 유튜브 영상 ID를 넣으세요))
+[![시연 영상](https://img.youtube.com/vi/C32XiyRpUtI/hqdefault.jpg)](https://www.youtube.com/watch?v=C32XiyRpUtI)
 
 **무인 점포에서 주문부터 제조, 서빙까지 전 과정을 자동화한 서비스 로봇 시스템**
 
