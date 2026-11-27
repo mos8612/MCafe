@@ -1,5 +1,7 @@
 <div align="center">
 
+# 무인 점포용 제조·서빙 로봇 시스템
+
 [![시연 영상](https://img.youtube.com/vi/XCVWKAqvQ0w/hqdefault.jpg)](https://www.youtube.com/watch?v=XCVWKAqvQ0w)
 
 **🤖 무인 점포에서 주문부터 제조, 서빙까지 전 과정을 자동화한 서비스 로봇 시스템**
