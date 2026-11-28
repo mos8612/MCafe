@@ -1,4 +1,4 @@
-> 📌 [**프로젝트 소개 바로가기**](./docs/project-overview.md) (서비스 소개 · 주요 기능 · 팀원)
+> 👉 [**프로젝트 소개 바로가기**](./docs/project-overview.md) (서비스 소개 · 주요 기능 · 팀원)
 
 <table>
   <tr>
