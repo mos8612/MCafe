@@ -31,7 +31,7 @@
 - 결제가 완료된 주문 데이터는 Firebase 연동과 더불어 ROS, MQTT 방식으로 로봇 측에 즉시 전달됩니다.
 - 현장 네트워크 환경에 따라 ROS와 MQTT 통신 방식을 선택·전환할 수 있어, 통신이 불안정한 상황에서도 안정적으로 주문을 접수합니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="키오스크 주문 접수" src="https://github.com/user-attachments/assets/253fcc72-1bc3-4ef2-9601-5c40650cd2ae" />
 
 ### 2. 다관절 로봇 자동 제조
 
@@ -39,7 +39,7 @@
 - 관절별 이동 각도에 맞춰 속도와 가감속을 동기화함으로써, 전 축이 목표 지점에 동시에 도착하도록 정밀하게 제어합니다.
 - 제조가 완료되면 양방향 통신으로 서빙 로봇에 출발 신호를 보내고, 서빙 로봇의 동작 신호에 맞춰 다음 작업을 이어갑니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="다관절 로봇 자동 제조" src="https://github.com/user-attachments/assets/346ef4cb-2cee-499b-b2e5-7110e7d5823f" />
 
 ### 3. 자율주행 서빙 연동
 
@@ -47,7 +47,7 @@
 - 주행 중 LiDAR 센서로 장애물을 실시간 회피하며, 4륜 서스펜션 구조와 IMU 센서 제어를 통해 일정한 속도로 안정적인 이동을 유지합니다.
 - 서빙 동작 신호를 다관절 로봇과 양방향으로 주고받아 제조와 전달 공정이 끊김 없이 순차적으로 연동되도록 합니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="자율주행 서빙 연동" src="https://github.com/user-attachments/assets/09a6fb47-2382-45f4-96f7-df4c36bb0054" />
 
 # 시스템 아키텍처
 
