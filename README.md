@@ -11,7 +11,7 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://youtu.be/RY_IsXZ8oGg"><b>MCafe 시연 영상 (Click!)</b></a>
+      <a href="https://youtu.be/RY_IsXZ8oGg"><b>MCafe 시연 영상 (Click)</b></a>
     </td>
     <td align="center">
       <b>무인 자동화 시스템 동작 흐름도</b>
